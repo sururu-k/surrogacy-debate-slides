@@ -192,8 +192,8 @@ Note:
 ## 子どもの権利条約から見ると、どちらが子どもを守れるのか？
 
 <table class="cases" style="width:100%;font-size:20px"><thead><tr><th style="width:10%">条文</th><th style="width:24%">守るべき権利</th><th style="color:var(--orange)">禁止（今の日本）</th><th style="color:var(--blue)">法律で認めて管理</th></tr></thead><tbody><tr><td style="font-weight:700;font-size:22px;white-space:nowrap">第3条</td><td style="font-weight:700">子どもの最善の利益</td><td style="color:var(--orange)">親子関係が決まらないまま、海外で生まれる</td><td style="color:var(--blue)">生まれる前に、国が審査して守る</td></tr><tr><td style="font-weight:700;font-size:22px;white-space:nowrap">第7条</td><td style="font-weight:700">出生登録・国籍・親を知る権利</td><td style="color:var(--orange)">出生届が受理されない、<strong>無国籍</strong>になる</td><td style="color:var(--blue)">生まれた時点で法律上の親が決まる</td></tr><tr><td style="font-weight:700;font-size:22px;white-space:nowrap">第8条</td><td style="font-weight:700">身元（アイデンティティ）を守る</td><td style="color:var(--orange)">海外の記録は残らない</td><td style="color:var(--blue)">国が記録し、出自を知る権利を保障</td></tr><tr><td style="font-weight:700;font-size:22px;white-space:nowrap">第35条</td><td style="font-weight:700">子どもの売買を防ぐ</td><td style="color:var(--orange)">お金で動く海外の商業型に流れる</td><td style="color:var(--blue)"><strong>報酬禁止</strong>で売買にしない</td></tr></tbody></table>
-<p style="font-size:20px;margin:10px 0 0">国連の特別報告者（2018年）も「利他型の代理出産は子どもの売買にあたらない」「厳しく規制して認めることは可能」と述べている。</p>
-<p class="takeaway">子どもの権利条約を守るには、禁止ではなく<strong>法律で認めて管理する</strong>ほうがよい。</p>
+<p style="font-size:20px;margin:10px 0 0">条約は代理出産について直接決めていない。でも、上の権利を守るよう国に求めている。国連の特別報告者（2018年）も「利他型の代理出産は子どもの売買にあたらない」「厳しく規制して認めることは可能」と述べている。</p>
+<p class="takeaway">条約が守れと言う子どもの権利を守るには、禁止より<strong>法律で認めて管理する</strong>ほうがよい。</p>
 <p class="source">出典：児童の権利に関する条約（日本は1994年批准）第3・7・8・35条、国連特別報告者 A/HRC/37/60（2018）</p>
 
 Note:
