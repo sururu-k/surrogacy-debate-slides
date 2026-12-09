@@ -1,7 +1,7 @@
 <div class="cover">
 <p class="eyebrow">公共 ディベート ／ 肯定側</p>
-<h1>日本でも代理出産を<br>法律で認め、国が管理すべきだ</h1>
-<p class="subtitle">当事者の満足度・20年の追跡研究・外国の実例から</p>
+<h1>日本でも代理出産を<br>自由化すべきだ</h1>
+<p class="subtitle">法律のルールの下で、望む人が選べるように</p>
 <p class="authors"><strong>肯定側チーム</strong></p>
 </div>
 
@@ -9,6 +9,25 @@ Note:
 肯定側の立論を始めます。結論は、代理出産を法律で認め、国のルールの下で管理すべきだということです。
 
 ---
+## 「自由化」とは、何をすることなのか？
+
+<div style="display:grid;grid-template-columns:1fr 80px 1fr;align-items:center;gap:10px;margin:0 0 12px">
+<div class="panel orange" style="text-align:center;padding:10px 14px"><p style="font-size:18px;color:var(--muted);margin:0">今の日本</p><p style="font-size:32px;font-weight:700;color:var(--orange);margin:2px 0">事実上の禁止</p><p style="font-size:20px;margin:0">国内では誰も選べない</p></div>
+<svg viewBox="0 0 80 60" style="width:64px;height:48px"><path d="M5,22 H45 V8 L75,30 L45,52 V38 H5 Z" fill="#436ca9"/></svg>
+<div class="panel blue" style="text-align:center;padding:10px 14px"><p style="font-size:18px;color:var(--muted);margin:0">自由化</p><p style="font-size:32px;font-weight:700;color:var(--blue);margin:2px 0">選べるようにする</p><p style="font-size:20px;margin:0">条件を満たせば、誰でも選べる</p></div>
+</div>
+<p style="font-size:22px;margin:0 0 8px">世の中の「自由化」には、どれもルールがある</p>
+<div class="grid three" style="gap:12px">
+<div class="panel" style="padding:8px 12px"><p style="font-size:22px;font-weight:700;color:var(--blue);margin:0">電力・売電 <span style="font-size:18px;color:var(--muted)">2016年</span></p><p style="font-size:17px;margin:2px 0 0;line-height:1.4">誰でも電力会社を選べる。家の太陽光の電気も売れる</p><p style="font-size:14px;color:var(--muted);margin:2px 0 0">ルール：電気事業法、国の登録・認定</p></div><div class="panel" style="padding:8px 12px"><p style="font-size:22px;font-weight:700;color:var(--blue);margin:0">テレビ放送 <span style="font-size:18px;color:var(--muted)">1951年〜</span></p><p style="font-size:17px;margin:2px 0 0;line-height:1.4">NHKだけだった放送に、民放が参入</p><p style="font-size:14px;color:var(--muted);margin:2px 0 0">ルール：放送法・電波法の免許</p></div><div class="panel" style="padding:8px 12px"><p style="font-size:22px;font-weight:700;color:var(--blue);margin:0">携帯・SIM <span style="font-size:18px;color:var(--muted)">2021年</span></p><p style="font-size:17px;margin:2px 0 0;line-height:1.4">SIMロック原則禁止。格安SIMも自由に選べる</p><p style="font-size:14px;color:var(--muted);margin:2px 0 0">ルール：電気通信事業法</p></div><div class="panel" style="padding:8px 12px"><p style="font-size:22px;font-weight:700;color:var(--blue);margin:0">お米・JA <span style="font-size:18px;color:var(--muted)">2004年・2016年</span></p><p style="font-size:17px;margin:2px 0 0;line-height:1.4">お米を誰でも売れる。JA全中の監査・指導の権限もなくなった</p><p style="font-size:14px;color:var(--muted);margin:2px 0 0">ルール：食糧法の届出、農協法</p></div><div class="panel" style="padding:8px 12px"><p style="font-size:22px;font-weight:700;color:var(--blue);margin:0">薬のネット販売 <span style="font-size:18px;color:var(--muted)">2014年</span></p><p style="font-size:17px;margin:2px 0 0;line-height:1.4">ほとんどの市販薬をネットで買える</p><p style="font-size:14px;color:var(--muted);margin:2px 0 0">ルール：薬剤師が関わる販売ルール</p></div><div class="panel" style="padding:8px 12px"><p style="font-size:22px;font-weight:700;color:var(--blue);margin:0">車の運転 <span style="font-size:18px;color:var(--muted)">―</span></p><p style="font-size:17px;margin:2px 0 0;line-height:1.4">誰でも運転できる</p><p style="font-size:14px;color:var(--muted);margin:2px 0 0">ルール：運転免許</p></div>
+</div>
+<p class="takeaway">自由化とは<strong>禁止をやめること</strong>。ルールをなくすことではない。</p>
+
+Note:
+最初に言葉の意味を決めておきます。私たちの言う自由化とは、今の事実上の禁止をやめて、条件を満たせば誰でも代理出産を選べるようにすることです。
+電力も、テレビ放送も、携帯のSIMも、お米やJAも、薬のネット販売も、どれもルールの下で自由になりました。ルールのない自由化は、インドやタイのように搾取や無国籍を生み、結局禁止されて長続きしません。
+
+---
+
 
 ## なぜ、代理出産の制度が必要なのか？
 
@@ -183,6 +202,21 @@ Note:
 
 ---
 
+## 国連は、代理出産をどう見ているのか？
+
+<div class="grid">
+<div class="panel blue"><p style="font-size:20px;color:var(--muted);margin:0">子どもの売買を担当する特別報告者（2018年）</p><p style="font-size:32px;font-weight:700;color:var(--blue);margin:4px 0 8px">規制して認めてよい</p><p style="font-size:21px;margin:0">「利他型の代理出産は、子どもの売買にあたらない」<br>「厳しく規制して認めることは可能」</p></div><div class="panel orange"><p style="font-size:20px;color:var(--muted);margin:0">女性に対する暴力を担当する特別報告者（2025年）</p><p style="font-size:32px;font-weight:700;color:var(--orange);margin:4px 0 8px">すべて廃止すべき</p><p style="font-size:21px;margin:0">代理出産を「あらゆる形で根絶」し、禁止する国際条約を作るよう求めた</p></div>
+</div>
+<p style="font-size:21px;margin:14px 0 0">どちらも<strong>特別報告者1人の意見</strong>で、国連全体の決定ではない。子どもを守る担当者は、禁止ではなく規制を求めている。</p>
+<p class="takeaway">子どもの立場から見る国連の専門家は、<strong>規制して認めること</strong>を支持している。</p>
+<p class="source">出典：国連人権理事会 A/HRC/37/60（2018、子どもの売買等に関する特別報告者）、国連総会 A/80/158（2025、Reem Alsalem）</p>
+
+Note:
+否定側は「国連が廃止を求めている」と言うかもしれません。でもそれは、女性に対する暴力を担当する特別報告者1人の意見です。
+子どもの売買を担当する特別報告者は2018年に、利他型の代理出産は子どもの売買にあたらず、厳しく規制して認めることは可能だと述べています。
+
+---
+
 ## 日本の人は、代理出産をどう考えているのか？
 
 <svg class="chart" style="height:250px;width:auto" viewBox="0 0 1180 300" role="img" aria-label="2007年厚生労働省調査 3412人：認めてよい54.0%、わからない29.7%、認められない16.0%。2003年調査 3647人：認めてよい46.0%、わからない32%、認められない22.0%。">
@@ -212,7 +246,7 @@ Note:
 <div class="bar" style="grid-template-columns:520px 1fr;font-size:26px"><span class="lab">不妊治療のために、海外へ行くことを<strong>考えている</strong></span><div class="track" style="height:46px"><div class="fill gray" style="width:64.5%"></div><span class="val" style="left:calc(64.5% + 10px);font-size:36px">12.9%</span></div></div>
 <div class="bar" style="grid-template-columns:520px 1fr;font-size:26px"><span class="lab">代理出産のために、海外へ行くことを<strong>考えている</strong></span><div class="track" style="height:46px"><div class="fill orange" style="width:32%"></div><span class="val" style="left:calc(32% + 10px);font-size:36px">6.4%</span></div></div>
 </div>
-<p style="font-size:24px;margin:22px 0 10px">実際に日本人が代理出産のために向かった国</p>
+<p style="font-size:24px;margin:22px 0 10px">実際に日本人が代理出産のために向かった国　<span style="font-size:19px;color:var(--muted)">（何人が行ったかは<strong>国も把握していない</strong>。わかっているだけでウクライナに60人以上）</span></p>
 <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:14px">
 <div style="text-align:center"><img class="flag lg" src="figs/flag-us.svg" alt="米国の国旗"><p style="font-size:22px;font-weight:700;color:var(--navy);margin:4px 0 0">米国</p></div><div style="text-align:center"><img class="flag lg" src="figs/flag-in.svg" alt="インドの国旗"><p style="font-size:22px;font-weight:700;color:var(--navy);margin:4px 0 0">インド</p></div><div style="text-align:center"><img class="flag lg" src="figs/flag-th.svg" alt="タイの国旗"><p style="font-size:22px;font-weight:700;color:var(--navy);margin:4px 0 0">タイ</p></div><div style="text-align:center"><img class="flag lg" src="figs/flag-ua.svg" alt="ウクライナの国旗"><p style="font-size:22px;font-weight:700;color:var(--navy);margin:4px 0 0">ウクライナ</p></div><div style="text-align:center"><img class="flag lg" src="figs/flag-ge.svg" alt="ジョージアの国旗"><p style="font-size:22px;font-weight:700;color:var(--navy);margin:4px 0 0">ジョージア</p></div>
 </div>
@@ -394,6 +428,25 @@ Note:
 Note:
 「養子をもらえばいい」と言われたら、こう返します。子宮のない女性約6万人に対して、特別養子縁組は1年に約700件です。
 そもそも養子縁組は子どものための制度で、大人の願いをかなえる代わりではありません。どちらか一つではなく、両方を選べるようにすべきです。
+
+---
+
+## 代理母は、お金のために強制されていないか？
+
+<div class="grid" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+<div class="panel blue" style="text-align:center"><p style="font-size:52px;font-weight:700;color:var(--blue);margin:0">報酬0円</p><p style="font-size:20px;margin:6px 0 0">こちらの案は報酬禁止。お金のために代理母になる理由がない</p></div>
+<div class="panel" style="text-align:center"><p style="font-size:44px;font-weight:700;color:var(--orange);margin:0">27%<span style="font-size:28px;color:var(--muted)"> vs </span><span style="color:var(--blue)">0%</span></p><p style="font-size:20px;margin:6px 0 0">出産後のうつ。インド（商業型）と英米（規制あり）</p></div>
+<div class="panel" style="text-align:center"><p style="font-size:52px;font-weight:700;color:var(--blue);margin:0">86%</p><p style="font-size:20px;margin:6px 0 0">英国の代理母66人のうち、代理出産を人にすすめると答えた人</p></div>
+<div class="panel" style="text-align:center"><p style="font-size:40px;font-weight:700;color:var(--blue);margin:0">生体移植</p><p style="font-size:20px;margin:6px 0 0">日本は家族への腎臓・肝臓の提供を、本人の同意と審査で認めている</p></div>
+</div>
+<p style="font-size:21px;margin:14px 0 0">本当に自分で決めたかは、<strong>出産経験・心理カウンセリング・国の事前承認</strong>で確かめる。</p>
+<p class="takeaway">貧しい女性を守るのは禁止ではなく、<strong>報酬禁止と国の審査</strong>だ。</p>
+<p class="source">出典：Rashidian ほか 2026（メタ分析）、Lamba ほか 2018（Human Reproduction）、SurrogacyUK 報告書（Horsey ほか 2025）、日本移植学会 生体臓器移植の指針</p>
+
+Note:
+「経済的に弱い女性が、本当は自分で決められずに代理母にさせられる」という反論には、こう返します。
+私たちの案は報酬禁止なので、お金のために代理母になる理由がありません。搾取が起きているのはインドのような商業型の国で、出産後のうつは27%ですが、規制のある英米では0%です。日本が禁止しているから、日本人がそういう国へ行っているのです。
+また日本は、家族への生体移植を本人の同意と審査で認めています。代理出産だけを禁止する理由はありません。
 
 ---
 
