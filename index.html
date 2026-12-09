@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>代理出産ディベート 肯定側スライド</title>
+  <meta name="claude:search" content="高校のディベート用の、代理出産の法制化に賛成する肯定側のスライド。reveal.jsで作り、矢印キーでページを送る。白地にネイビーの学会発表風デザインで、代理母と子どもの満足度、20年の追跡研究、英国・米国の実例、日本人の海外渡航の事例、想定反論への返しをグラフと表で示す。">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/white.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css">
+  <style>
+    /* ===== CSS2026 スライドと同じスタイル（白背景・ネイビー基調） ===== */
+    :root {
+      --navy: #22344f;
+      --blue: #436ca9;
+      --blue-bg: #e8f0fa;
+      --text: #263746;
+      --muted: #516575;
+      --border: #c9d6e6;
+      --orange: #b5475a;
+      --purple: #6541a5;
+      --r-main-font: "Helvetica Neue", Arial, "Yu Gothic", Meiryo, sans-serif;
+      --r-main-font-size: 30px;
+      --r-main-color: var(--text);
+      --r-heading-font: var(--r-main-font);
+      --r-heading-text-transform: none;
+      --r-link-color: var(--blue);
+    }
+    .reveal { font-family: var(--r-main-font); font-size: 30px; color: var(--text); }
+    .reveal .slides { text-align: left; }
+    .reveal .slides section { box-sizing: border-box; padding: 28px 44px; }
+    .reveal *, .reveal *::before, .reveal *::after { box-sizing: border-box; }
+    /* 見出し */
+    .reveal h1 { font-size: 58px; font-weight: 700; color: var(--navy); line-height: 1.4; text-transform: none; }
+    .reveal h2 { font-size: 41px; font-weight: 700; color: var(--navy); line-height: 1.35; text-transform: none; margin: 0 0 28px; padding-bottom: 14px; border-bottom: 3px solid var(--navy); }
+    .reveal h3 { font-size: 28px; font-weight: 700; color: var(--blue); line-height: 1.5; text-transform: none; margin: 0 0 16px; }
+    /* 本文 */
+    .reveal p, .reveal li { font-size: 28px; line-height: 1.6; }
+    .reveal p { margin: 14px 0; }
+    .reveal strong { color: var(--navy); }
+    .reveal em { color: var(--muted); font-style: normal; }
+    .reveal a { text-decoration: underline; text-underline-offset: 4px; }
+    .reveal .eyebrow { font-size: 20px; letter-spacing: .09em; color: var(--blue); font-weight: 700; margin: 0 0 18px; }
+    .reveal .lead { font-size: 35px; font-weight: 700; line-height: 1.55; }
+    .reveal .small { font-size: 22px; line-height: 1.5; }
+    .reveal .source { font-size: 17px; line-height: 1.5; color: var(--muted); margin: 16px 0 0; }
+    .reveal .muted { color: var(--muted); }
+    .reveal .takeaway { margin-top: 14px; padding: 12px 22px; background: var(--blue-bg); border-left: 5px solid var(--blue); font-size: 28px; line-height: 1.5; }
+    .reveal .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; align-items: start; }
+    .reveal .grid.tl { grid-template-columns: 3fr 2fr; }
+    .reveal pre.json-snippet code { font-size: 17px; line-height: 1.45; }
+    .reveal .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .reveal .panel { padding: 24px; border: 1px solid var(--border); border-radius: 12px; background: #f7f9fc; min-width: 0; }
+    .reveal .panel.blue { background: var(--blue-bg); border-color: #b7cbe6; }
+    .reveal .panel.orange { background: #fbf0f2; border-color: #e3bcc4; }
+    .reveal .panel.purple { background: #f5f1fc; border-color: #cdbde4; }
+    .reveal .panel p { font-size: 26px; margin: 10px 0 0; }
+    .reveal .panel .small { font-size: 22px; }
+    .reveal .panel .actor { font-size: 20px; color: var(--orange); font-weight: 700; margin-top: 10px; }
+    .reveal .panel .step-label { font-size: 18px; font-weight: 700; color: var(--blue); margin: 0 0 4px; letter-spacing: 0.04em; }
+    .reveal .label { font-size: 19px; font-weight: 700; color: var(--blue); margin-bottom: 12px; }
+    .reveal .bitstrip { display: flex; align-items: center; gap: 6px; margin: 6px 0 8px 0; font-size: 16px; }
+    .reveal .bitstrip .bitname { font-family: monospace; font-weight: 700; margin-right: 8px; }
+    .reveal .bitstrip .bit { width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; font-family: monospace; font-weight: 700; font-size: 20px; border: 2px solid var(--blue); border-radius: 6px; background: #eaf3fb; color: var(--blue); }
+    .reveal .bitstrip .bit.stale { border-color: #c33; color: #c33; background: #fbeaea; border-style: dashed; }
+    .reveal .bitstrip .stale-label { color: #c33; font-weight: 700; margin-left: 8px; }
+    .reveal .section-tag { display: inline-block; font-size: 18px; font-weight: 700; letter-spacing: .08em; color: var(--blue); background: var(--blue-bg); border: 1px solid #9fb9d8; border-radius: 999px; padding: 3px 14px; margin: 0 0 8px; }
+    .reveal .problem { font-size: 26px; line-height: 1.5; color: var(--orange); margin: 8px 0 4px; }
+    .reveal .cover .agenda-line { font-size: 19px; color: var(--muted); letter-spacing: .05em; margin-top: 14px; }
+    .reveal .arrow { font-size: 42px; text-align: center; color: var(--blue); margin: 12px 0; }
+    .reveal .flow { display: grid; grid-template-columns: 1fr 60px 1fr 60px 1fr; align-items: center; gap: 12px; margin: 24px 0; }
+    .reveal .flow.plain { grid-template-columns: repeat(3, 1fr); }
+    .reveal .flow .panel { text-align: center; }
+    .reveal .flow .arrow { margin: 0; }
+    .reveal .flow .number { font-size: 50px; display: block; color: var(--blue); font-weight: 700; }
+    .reveal .diagram { display: block; width: 100%; height: auto; margin: 14px 0; }
+    .reveal .diagram text { font-family: var(--r-main-font); }
+    .reveal .explanation-visual { display: block; width: 100%; height: 300px; object-fit: contain; margin: 10px 0; }
+    .reveal .result-visual { display: block; width: 100%; height: 330px; object-fit: contain; margin: 12px 0; }
+    .reveal .visual-story { display: grid; grid-template-columns: 420px minmax(0, 1fr); gap: 42px; align-items: center; margin: 22px 0; }
+    .reveal .web-illustration { display: block; width: 100%; height: 310px; object-fit: contain; margin: 0; }
+    .reveal .scope-visual { display: block; margin: 4px auto; height: 190px; width: auto; max-width: 100%; object-fit: contain; }
+    .reveal .pipeline-visual { display: block; margin: 4px auto; height: 228px; width: auto; max-width: 100%; object-fit: contain; }
+    .reveal .story-copy p { font-size: 30px; line-height: 1.65; margin: 18px 0; }
+    .reveal .story-copy .lead { font-size: 37px; line-height: 1.55; }
+    .reveal .story-copy .small { font-size: 22px; margin: 12px 0; }
+    .reveal .proof-step { padding: 12px 18px; border-left: 5px solid var(--blue); margin: 0 0 16px; background: var(--blue-bg); }
+    .reveal .proof-step strong { font-size: 29px; }
+    .reveal .proof-step p { font-size: 25px; line-height: 1.5; margin: 6px 0 0; }
+    .reveal .premise-list { display: grid; gap: 12px; }
+    .reveal .premise-list p { font-size: 26px; margin: 0; line-height: 1.5; }
+    .reveal .premise-list code { font-size: 17px; overflow-wrap: anywhere; }
+    .reveal .guarantee { padding: 28px; border: 2px solid #9fb9d8; border-radius: 12px; background: var(--blue-bg); }
+    .reveal .guarantee .lead { font-size: 37px; }
+    .reveal .hypothesis { font-size: 25px; line-height: 1.55; color: var(--muted); }
+    .reveal .message { font-size: 32px; line-height: 1.55; margin: 24px 0 14px; }
+    .reveal .split-visual { height: 190px; margin: 4px auto; }
+    .reveal .agenda-list { margin: 8px 0; }
+    .reveal .agenda-row { display: grid; grid-template-columns: 56px 190px 1fr; align-items: baseline; gap: 14px; padding: 8px 4px; border-bottom: 1px solid var(--border); font-size: 22px; }
+    .reveal .agenda-row .no { font-weight: 700; color: var(--blue); text-align: center; }
+    .reveal .agenda-row .name { font-weight: 700; color: var(--navy); }
+    
+    .reveal .brand-lockup { display: flex; align-items: center; gap: 24px; margin-bottom: 18px; }
+    .reveal .brand-lockup h3 { font-size: 36px; margin: 0; color: var(--navy); }
+    .reveal .ethereum-logo { display: block; width: 64px; height: 94px; object-fit: contain; margin: 0; }
+    .reveal .architecture-visual { display: block; width: 100%; height: 350px; object-fit: contain; margin: 12px 0; }
+    .reveal .architecture-visual.short { height: 240px; margin: 6px auto; }
+    .reveal .term-line { margin: 8px 0; line-height: 1.5; }
+    .reveal .term { font-size: 42px; font-weight: 700; color: var(--blue); background: var(--blue-bg); padding: 0 12px; border-radius: 6px; }
+    .reveal .speca-visual { display: block; width: 100%; height: auto; max-height: 270px; margin: 10px auto; object-fit: contain; }
+    .reveal .scenario-visual { display: block; width: 100%; height: 190px; object-fit: contain; margin: 4px 0; }
+    .reveal .spec-screenshot { display: block; margin: 6px auto; max-height: 330px; max-width: 80%; border: 1px solid #c9d4de; border-radius: 8px; box-shadow: 0 4px 14px rgba(30,60,90,.18); }
+
+    .reveal .route { display: flex; align-items: center; gap: 24px; padding: 10px 20px; background: #f5f7fa; border-radius: 8px; font-size: 26px; }
+    .reveal .route span { font-size: 20px; color: var(--muted); }
+    .reveal .route + .route { margin-top: 8px; }
+    .reveal .extraction-flow { margin: 34px 0; }
+    .reveal .client-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin: 26px 0; }
+    .reveal .client { padding: 22px 14px; border: 1px solid var(--border); border-radius: 12px; text-align: center; }
+    .reveal .client:nth-child(1) { background: #f5f1fc; }
+    .reveal .client:nth-child(2) { background: #fff7ec; }
+    .reveal .client:nth-child(3) { background: #eef8fb; }
+    .reveal .client:nth-child(4) { background: #fff4f6; }
+    .reveal img { background: transparent; border: 0; box-shadow: none; }
+    .reveal .client img { width: 96px; height: 96px; object-fit: contain; margin: 0 0 16px; }
+    .reveal .client h3 { font-size: 28px; color: var(--navy); margin: 0 0 8px; }
+    .reveal .client p { font-size: 25px; margin: 0; }
+    .reveal .client .small { font-size: 19px; margin-top: 8px; }
+    /* キーメッセージ（引用ブロック） */
+    .reveal blockquote { width: 100%; margin: 18px 0; padding: 22px 26px; background: var(--blue-bg); border-left: 5px solid var(--blue); border-radius: 4px; box-shadow: none; font-size: 27px; line-height: 1.55; font-style: normal; }
+    .reveal blockquote p { font-size: inherit; margin: 0; }
+    /* テーブル */
+    .reveal table { width: 100%; font-size: 23px; margin: 16px 0; }
+    .reveal th { background: #eef4f8; color: var(--navy); }
+    .reveal th, .reveal td { padding: 14px 18px; border: 1px solid var(--border); line-height: 1.5; vertical-align: top; }
+    /* コード */
+    .reveal pre { width: 100%; margin: 16px 0; box-shadow: none; border: 1px solid var(--border); border-radius: 6px; font-size: 21px; line-height: 1.55; }
+    .reveal pre code { padding: 18px 20px; max-height: none; overflow: visible; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .reveal code { font-family: Consolas, "Liberation Mono", monospace; }
+    .reveal .proof-code { font-family: Consolas, monospace; font-size: 19px; line-height: 1.8; padding: 20px; background: #f5f7fa; border: 1px solid var(--border); border-radius: 8px; }
+    .reveal .proof-code.tight { font-size: 16px; line-height: 1.5; padding: 12px 16px; }
+    .reveal .proof-code div { white-space: pre-wrap; overflow-wrap: anywhere; }
+    .reveal mark { color: #513c06; background: #ffe49b; padding: 2px 3px; border-radius: 3px; }
+    .reveal .premise { padding: 14px 18px; margin-bottom: 12px; background: #fff8e6; border-left: 4px solid #b98700; font-size: 24px; }
+    .reveal .big-number { font-size: 100px; line-height: 1.1; font-weight: 700; color: var(--blue); }
+    .reveal .result-layout { display: grid; grid-template-columns: 330px 1fr; gap: 40px; align-items: center; margin: 38px 0 26px; }
+    .reveal .result-bar { display: flex; height: 106px; border-radius: 8px; overflow: hidden; font-weight: 700; color: white; font-size: 29px; }
+    .reveal .result-bar div { display: flex; align-items: center; justify-content: center; }
+    .reveal .result-bar .not-explicit { width: 84.210526%; background: var(--blue); }
+    .reveal .result-bar .disputed { width: 15.789474%; background: #a84c1d; }
+    .reveal .summary { font-size: 44px; line-height: 1.6; font-weight: 700; color: var(--navy); margin: 38px 0; }
+    /* Leanの仕組み：左にソース、右に build → カーネル → 実行バイナリの一本の流れ */
+    .reveal .lean-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; margin: 4px 0 0; }
+    .reveal .lean-editor { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: #f5f7fa; }
+    .reveal .lean-editor .filebar { background: var(--navy); color: #fff; font-family: Consolas, monospace; font-size: 17px; padding: 6px 14px; }
+    .reveal .lean-code { display: grid; grid-template-columns: 28px 1fr; font-family: Consolas, "Liberation Mono", monospace; font-size: 17.5px; line-height: 1.6; padding: 10px 14px 10px; }
+    .reveal .lean-code .ln { color: #9bacba; text-align: right; padding-right: 10px; }
+    .reveal .lean-code .src { white-space: pre; }
+    .reveal .lean-code .kw { color: var(--blue); font-weight: 700; }
+    .reveal .lean-code .thm { color: var(--orange); font-weight: 700; }
+    .reveal .lean-pipe .step-head { font-size: 21px; font-weight: 700; color: var(--navy); margin: 0 0 2px; }
+    .reveal .lean-pipe .step-sub { font-size: 15px; color: var(--muted); margin: 0; }
+    .reveal .pipe-arrow { display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--blue); font-size: 18px; line-height: 1; margin: 7px 0; }
+    .reveal .pipe-arrow code { font-size: 16px; color: var(--blue); }
+    .reveal .pipe-box { border: 1px solid var(--border); border-radius: 8px; background: #f7f9fc; padding: 10px 14px 12px; }
+    .reveal .dep-graph { display: block; width: 100%; height: 88px; margin: 0; }
+    .reveal .kernel-band { background: var(--navy); border-radius: 8px; padding: 10px 16px; }
+    .reveal .kernel-band .step-head { color: #fff; font-size: 24px; }
+    .reveal .kernel-band .step-sub { color: #9fb4c4; }
+    .reveal .verdict { display: flex; gap: 10px; align-items: baseline; font-size: 19px; margin: 6px 0 0; }
+    .reveal .verdict .mark { font-weight: 700; font-size: 19px; width: 18px; }
+    .reveal .verdict.ok { color: #e8f3fb; }
+    .reveal .verdict.ng { color: #ffb398; }
+    .reveal .c-strip { background: #243a4e; border-radius: 6px; padding: 8px 12px; margin: 8px 0 0; font-family: Consolas, monospace; font-size: 14.5px; line-height: 1.5; color: #9fd0a8; white-space: pre; overflow: hidden; }
+    /* Lean の定理と仕様の文章の対比（RQ・提案手法） */
+    .reveal .compare { display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 20px; align-items: start; margin: 6px 0 0; }
+    .reveal .compare > * { min-width: 0; }
+    .reveal .compare .filebar { background: var(--navy); color: #fff; font-family: Consolas, monospace; font-size: 15px; padding: 6px 14px; display: flex; justify-content: space-between; gap: 12px; }
+    .reveal .compare .filebar .origin { color: #9fb4c4; }
+    .reveal .compare .lean-code { grid-template-columns: 24px 1fr; font-size: 15px; line-height: 1.52; padding: 8px 12px; }
+    .reveal .lean-code .cm { color: #7d909e; }
+    .reveal .lean-code mark { background: #ffe49b; color: #513c06; padding: 1px 2px; border-radius: 2px; }
+    .reveal .lean-code mark.absent { background: #fbe2d6; color: #8c3a0e; }
+    .reveal .pick { display: flex; align-items: baseline; gap: 12px; margin: 10px 0 0; font-size: 19px; }
+    .reveal .pick code { white-space: nowrap; font-size: 17px; }
+    .reveal .pick .tag { font-size: 16px; font-weight: 700; color: #8c3a0e; background: #fbe2d6; border-radius: 4px; padding: 2px 10px; white-space: nowrap; }
+    .reveal .pick .tag.keep { color: #513c06; background: #ffe49b; }
+    .reveal .grep-strip { display: flex; align-items: baseline; gap: 14px; margin: 10px 0 0; padding: 8px 14px; background: #243a4e; border-radius: 6px; font-family: Consolas, monospace; font-size: 15px; color: #cfe0ec; }
+    .reveal .grep-strip .count { color: #ff9b76; font-weight: 700; font-size: 18px; }
+    /* 本研究の内容：問いと研究内容のブロック */
+    .reveal .qa-block { border: 1px solid var(--border); border-radius: 10px; background: #f7f9fc; padding: 12px 20px 14px; }
+    .reveal .qa-block + .qa-block { margin-top: 12px; }
+    .reveal .qa-block.rq { background: var(--blue-bg); border-color: #b7cbe6; }
+    .reveal .qa-block .blabel { font-size: 17px; font-weight: 700; letter-spacing: .07em; color: var(--blue); margin: 0 0 4px; }
+    .reveal .qa-block .btext { font-size: 28px; font-weight: 700; color: var(--navy); margin: 0; line-height: 1.45; }
+    .reveal .qa-block .bnote { font-size: 21px; color: var(--text); margin: 4px 0 0; line-height: 1.5; }
+    .reveal .qa-block .compare { margin-top: 10px; gap: 16px; }
+    .reveal .qa-block .lean-code { font-size: 15px; line-height: 1.55; padding: 8px 12px; }
+    .reveal .qa-block .filebar { font-size: 14px; padding: 5px 12px; }
+    /* 照合対象の一覧 */
+    .reveal table.inv { width: 100%; font-size: 20px; margin: 0; }
+    .reveal table.inv th, .reveal table.inv td { padding: 6px 14px; }
+    .reveal table.inv td.n, .reveal table.inv th.n { text-align: right; }
+    .reveal table.inv tr.total td { font-weight: 700; background: #eef4f8; }
+    .reveal table.inv code { font-size: 18px; }
+    .reveal .funnel { display: grid; gap: 6px; }
+    .reveal .funnel .f { border: 1px solid var(--border); border-radius: 8px; background: #f7f9fc; padding: 8px 14px; text-align: center; }
+    .reveal .funnel .f.last { background: var(--blue-bg); border-color: #b7cbe6; }
+    .reveal .funnel .f .n { display: block; font-size: 38px; font-weight: 700; color: var(--blue); line-height: 1.15; }
+    .reveal .funnel .f .l { display: block; font-size: 18px; color: var(--muted); }
+    .reveal .funnel .fa { text-align: center; color: var(--blue); font-size: 17px; line-height: 1; }
+    .reveal .fork-group { border: 1px solid var(--border); border-radius: 8px; background: #f7f9fc; padding: 10px 16px 12px; }
+    .reveal .fork-group + .fork-group { margin-top: 10px; }
+    .reveal .fork-group .head { display: flex; justify-content: space-between; align-items: baseline; font-size: 21px; font-weight: 700; color: var(--navy); margin: 0 0 6px; }
+    .reveal .fork-group .head .cnt { color: var(--blue); font-size: 26px; }
+    .reveal .fork-group .files { font-family: Consolas, monospace; font-size: 17px; color: var(--muted); margin: 0; line-height: 1.6; }
+    .reveal .steps { display: grid; gap: 7px; margin: 0; }
+    .reveal .steps .s { display: grid; grid-template-columns: 26px 1fr; gap: 10px; align-items: baseline; font-size: 20px; line-height: 1.45; }
+    .reveal .steps .s .no { font-weight: 700; color: var(--blue); }
+    .reveal .steps .s code { font-size: 17px; }
+    .reveal h2.one-line { font-size: 35px; white-space: nowrap; }
+    /* 考察・まとめ */
+    .reveal h3.sum-head { font-size: 24px; margin: 2px 0 6px; }
+    .reveal h3.sum-head.next { margin-top: 14px; color: var(--orange); }
+    .reveal ul.sum { margin: 0; padding-left: 28px; }
+    .reveal ul.sum li { font-size: 22px; line-height: 1.48; margin: 0 0 6px; }
+    /* 定理一覧・SPEC一覧 */
+    .reveal table.thm-list { width: 100%; font-size: 16.5px; margin: 4px 0 0; table-layout: fixed; }
+    .reveal table.thm-list th, .reveal table.thm-list td { padding: 1px 12px; line-height: 1.42; vertical-align: middle; }
+    .reveal table.thm-list th { font-size: 16px; }
+    .reveal table.thm-list code { font-size: 15.5px; overflow-wrap: anywhere; }
+    .reveal table.thm-list td.n, .reveal table.thm-list th.n { text-align: right; width: 70px; }
+    .reveal table.spec-list td.n, .reveal table.spec-list th.n { width: 190px; }
+    .reveal table.thm-list tr.group td { background: #eef4f8; font-weight: 700; color: var(--navy); }
+    .reveal table.thm-list tr.group code { font-size: 16px; }
+    .reveal table.thm-list td.sec { padding-left: 30px; }
+    .reveal table.spec-list { font-size: 19px; }
+    .reveal table.spec-list th, .reveal table.spec-list td { line-height: 1.45; }
+    .reveal table.spec-list code { font-size: 18px; }
+    .reveal table.spec-list code { font-size: 18px; }
+    .reveal table.spec-list th, .reveal table.spec-list td { padding: 4px 14px; }
+    /* スライド番号 */
+    .reveal .slide-number { font-size: 16px; color: var(--muted); background: white; padding: 6px 12px; }
+    /* タイトルスライド */
+    .reveal .cover { padding: 10px 0; }
+    .reveal .cover h1 { margin: 0 0 16px; }
+    .reveal .cover .eyebrow { margin-bottom: 12px; }
+    .reveal .cover .subtitle { font-size: 26px; color: var(--muted); line-height: 1.5; margin: 16px 0; }
+    .reveal .cover .authors { font-size: 21px; line-height: 1.7; margin-top: 24px; }
+    .reveal .hero-logo { width: 78px; height: 112px; object-fit: contain; float: right; margin: 0 30px 0 24px; }
+    @media print { .reveal .source { font-size: 17px; } }
+    /* ===== 代理出産ディベート用の追加 ===== */
+    .reveal .bars { display: grid; gap: 12px; margin: 10px 0; }
+    .reveal .bar { display: grid; grid-template-columns: 470px 1fr; gap: 16px; align-items: center; font-size: 22px; }
+    .reveal .bar .lab { color: var(--text); line-height: 1.35; }
+    .reveal .bar .track { position: relative; height: 32px; }
+    .reveal .bar .fill { height: 100%; border-radius: 4px; background: var(--blue); }
+    .reveal .bar .fill.gray { background: #7b8a99; }
+    .reveal .bar .fill.orange { background: var(--orange); }
+    .reveal .bar .val { position: absolute; top: 1px; font-weight: 700; color: var(--navy); white-space: nowrap; }
+    .reveal .bars.narrow .bar { grid-template-columns: 130px 1fr; font-size: 21px; }
+    .reveal .bars.narrow .bar .track { height: 26px; }
+    .reveal .chart { display: block; width: 100%; height: auto; margin: 4px 0; }
+    .reveal .chart text { font-family: var(--r-main-font); }
+    .reveal .chain { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 6px 0 4px; }
+    .reveal .chain .panel { padding: 12px 18px; text-align: center; }
+    .reveal .chain .panel p { margin: 0; font-size: 18px; }
+    .reveal .chain .arrow { margin: 0; font-size: 34px; color: var(--orange); }
+    .reveal .qa-row { display: grid; grid-template-columns: 340px 1fr; gap: 18px; align-items: start; margin: 0 0 10px; }
+    .reveal .qa-row .q { background: #fbf0f2; border: 1px solid #e3bcc4; border-radius: 8px; padding: 8px 14px; font-size: 21px; font-weight: 700; color: var(--orange); }
+    .reveal .qa-row .a { font-size: 22px; line-height: 1.5; padding-top: 7px; }
+    .reveal table.cases { font-size: 19px; margin: 6px 0; }
+    .reveal table.cases th, .reveal table.cases td { padding: 6px 12px; }
+    .reveal .panel h3 { margin-bottom: 6px; }
+    .reveal ul.refs li { font-size: 17px; line-height: 1.45; margin: 0 0 3px; }
+    .reveal img.flag { display: inline-block; height: 40px; width: auto; border: 1px solid #cbd8e2; border-radius: 3px; vertical-align: middle; margin: 0; }
+    .reveal img.flag.sm { height: 24px; margin-right: 8px; vertical-align: -4px; }
+    .reveal img.flag.lg { height: 72px; }
+    .reveal img.flag.xl { height: 168px; border-radius: 6px; }
+    .reveal .lockup { display: flex; align-items: center; gap: 18px; margin: 0 0 12px; }
+    .reveal .lockup p { margin: 0; font-size: 24px; color: var(--muted); }
+    .reveal .stat { text-align: center; }
+    .reveal .stat .big-number { font-size: 76px; margin: 6px 0 2px; }
+    .reveal .stat .flags { display: flex; justify-content: center; gap: 8px; }
+    .reveal .dest { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin: 8px 0 14px; }
+    .reveal .dest .panel { padding: 14px 12px; text-align: center; }
+    .reveal .dest .yr { font-size: 22px; font-weight: 700; color: var(--blue); margin: 8px 0 2px; }
+    .reveal .dest .nm { font-size: 24px; font-weight: 700; color: var(--navy); }
+    .reveal .dest .fact { font-size: 18px; line-height: 1.45; margin: 6px 0 0; color: var(--text); }
+    .reveal .dest .fact strong { color: var(--orange); }
+    .reveal .cover-flag { position: absolute; right: 60px; top: 120px; }
+    .reveal .hero-num { font-size: 110px; font-weight: 700; color: var(--blue); line-height: 1; margin: 0; }
+    .reveal .hero-num small { font-size: 60px; }
+    .reveal .hero-desc { font-size: 30px; line-height: 1.5; color: var(--text); margin: 12px 0 0; }
+    .reveal .problems { border: 3px solid var(--orange); border-radius: 10px; padding: 12px 24px; margin-top: 14px; }
+    .reveal .problems .ptitle { font-size: 24px; font-weight: 700; color: var(--orange); margin: 0 0 6px; }
+    .reveal .problems p { font-size: 26px; font-weight: 700; color: var(--navy); margin: 6px 0; line-height: 1.4; }
+    .reveal .donuts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin: 6px 0 10px; }
+    .reveal .donut { text-align: center; border: 1px solid var(--border); border-radius: 10px; padding: 12px 8px; }
+    .reveal .donut svg { width: 130px; height: 130px; display: block; margin: 6px auto; }
+    .reveal .donut .q { font-size: 19px; font-weight: 700; color: var(--navy); line-height: 1.4; margin: 4px 0 0; }
+    .reveal .donut .who { font-size: 16px; color: var(--muted); line-height: 1.4; margin: 4px 0 0; }
+    .reveal .tl-res { font-size: 17px; }
+    .reveal .quotes { margin-top: 10px; display: grid; gap: 6px; }
+    .reveal .quotes p { font-size: 17px; line-height: 1.45; margin: 0; padding-left: 14px; border-left: 3px solid var(--border); color: var(--text); }
+    .reveal .quotes p span { color: var(--muted); }
+    .reveal .move { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; align-items: stretch; margin: 6px 0; position: relative; }
+    .reveal .move .c { text-align: center; padding: 8px; }
+    .reveal .move .c h3 { margin: 6px 0 0; }
+    .reveal .move .c .ban { font-size: 18px; color: var(--orange); font-weight: 700; margin: 2px 0 0; }
+    .reveal .move .c .arr { font-size: 18px; color: var(--blue); margin: 0; }
+    .reveal .tl { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 18px 0 8px; position: relative; }
+    .reveal .tl::before { content: ""; position: absolute; left: 6%; right: 6%; top: 55px; border-top: 4px solid #cbd8e2; }
+    .reveal .tl .pt { text-align: center; padding: 0 8px; position: relative; }
+    .reveal .tl .age { font-size: 26px; font-weight: 700; color: var(--navy); margin: 0; }
+    .reveal .tl .dot { width: 22px; height: 22px; border-radius: 50%; background: var(--blue); margin: 4px auto 8px; position: relative; }
+    .reveal .tl .yr { font-size: 16px; color: var(--muted); margin: 0; }
+    .reveal .tl .res { font-size: 19px; line-height: 1.45; color: var(--text); margin: 6px 0 0; }
+    .reveal .tl .res strong { color: var(--blue); }
+    .reveal .tl .note { font-size: 15px; color: var(--muted); line-height: 1.4; margin: 4px 0 0; }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+      <section data-markdown="slides.md"
+               data-charset="utf-8"
+               data-separator="\r?\n---\r?\n"
+               data-separator-notes="^Note:">
+      </section>
+    </div>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/plugin/markdown/markdown.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/plugin/highlight/highlight.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/plugin/notes/notes.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/plugin/math/math.min.js"></script>
+  
+  <script>
+    Reveal.initialize({
+      width: 1280,
+      height: 720,
+      margin: 0.04,
+      center: false,
+      controls: true,
+      progress: true,
+      slideNumber: 'c/t',
+      hash: true,
+      transition: 'none',
+      scrollActivationWidth: null,
+      plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealMath.KaTeX ]
+    });
+  </script>
+</body>
+</html>

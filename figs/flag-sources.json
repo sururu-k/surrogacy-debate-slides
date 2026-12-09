@@ -1,0 +1,6 @@
+{
+  "package": "flag-icons 7.2.3 (MIT License, Copyright (c) 2013 Panayiotis Lipiridis)",
+  "source": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/4x3/",
+  "project": "https://github.com/lipis/flag-icons",
+  "files": ["flag-jp.svg","flag-gb.svg","flag-us.svg","flag-in.svg","flag-th.svg","flag-kh.svg","flag-la.svg","flag-ua.svg","flag-ge.svg","flag-il.svg","flag-np.svg"]
+}
